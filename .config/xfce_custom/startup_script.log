@@ -1,0 +1,9 @@
+Wed Sep 17 18:07:56 UTC 2025 root START
+total 36K
+drwxr-xr-x  2 root root 4.0K Sep 17 18:07 .
+drwx------ 21 root root 4.0K Sep 17 18:07 ..
+-rwxr-xr-x  1 root root  466 Sep 17 18:07 INFO
+-rwxr-xr-x  1 root root 9.3K Sep 17 18:07 firefox.desktop
+-rwxr-xr-x  1 root root  479 Sep 17 18:07 florence.desktop
+-rwxr-xr-x  1 root root 4.9K Sep 17 18:07 xfce-terminal.desktop
+Wed Sep 17 18:07:58 UTC 2025 root STOP
